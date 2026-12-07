@@ -1,699 +1,646 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en-GB" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Avalon Web Studio | Bespoke Websites & Business Cards in Glastonbury</title>
-  <meta name="description" content="Bespoke websites & matching QR business cards for local sole traders in Glastonbury & Somerset. £300 for 5 years (.co.uk) or £350 (.com) with zero monthly fees." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avalon Web Studio | Low Cost Web Presence for Local Businesses in Glastonbury</title>
+  <meta name="description" content="Bespoke websites, .co.uk domains, 5 years hosting, and QR-code business cards for Glastonbury & Somerset sole traders and small businesses. Zero monthly fees.">
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             forest: {
-              950: '#182617',
-              900: '#233622',
-              800: '#2d452c',
-              700: '#3b593a',
+              dark: '#263520',
+              DEFAULT: '#3a4d32',
+              light: '#4d6643'
             },
             sage: {
-              300: '#b7c9a6',
-              400: '#98b084',
-              500: '#789464',
+              light: '#e4edd4',
+              DEFAULT: '#c5d69f',
+              muted: '#9ab073'
+            },
+            terracotta: {
+              dark: '#6e1d14',
+              DEFAULT: '#8e281c',
+              light: '#b3392b'
             },
             cream: {
-              50: '#fbfaf7',
-              100: '#f5f2eb',
-              200: '#eae4d7',
-            },
-            gold: {
-              300: '#dfd1aa',
-              400: '#c8b482',
-              500: '#ae9760',
+              DEFAULT: '#f4f2ed',
+              dark: '#e8e4da'
             }
           },
           fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
           }
         }
       }
     }
   </script>
+  <style>
+    .bg-willow-pattern {
+      background-color: #263520;
+      background-image: linear-gradient(to bottom, rgba(38, 53, 32, 0.88), rgba(38, 53, 32, 0.94)), url('bg-willow.png');
+      background-size: 460px auto;
+      background-repeat: repeat;
+    }
+    .bg-acorn-pattern {
+      background-color: #7d2217;
+      background-image: linear-gradient(to bottom, rgba(125, 34, 23, 0.89), rgba(110, 29, 20, 0.94)), url('bg-acorn.png');
+      background-size: 520px auto;
+      background-repeat: repeat;
+    }
+    .bg-acanthus-pattern {
+      background-color: #f4f2ed;
+      background-image: linear-gradient(to bottom, rgba(244, 242, 237, 0.91), rgba(244, 242, 237, 0.95)), url('bg-acanthus.png');
+      background-size: 480px auto;
+      background-repeat: repeat;
+    }
+    .arch-frame {
+      border-radius: 9999px 9999px 1.25rem 1.25rem;
+    }
+  </style>
 </head>
-<body class="bg-cream-100 text-forest-950 font-sans antialiased selection:bg-forest-900 selection:text-cream-100">
+<body class="bg-cream text-stone-800 font-sans antialiased selection:bg-forest selection:text-white">
 
-  <header class="sticky top-0 z-50 bg-forest-900/95 backdrop-blur-md border-b border-gold-400/25 text-cream-100">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="#home" class="flex items-center gap-3.5 group">
-        <div class="w-12 h-12 rounded-full overflow-hidden border border-gold-400/40 bg-forest-950 flex items-center justify-center shrink-0 shadow-sm">
-          <img
-            src="aws-logo.png"
-            alt="Avalon Web Studio AWS Crest"
-            class="w-full h-full object-cover scale-110 group-hover:scale-115 transition-transform duration-300"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <span style="display:none" class="font-serif text-lg font-bold tracking-wider text-cream-100">AWS</span>
-        </div>
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-forest-dark/95 backdrop-blur-md border-b border-white/10 text-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <span class="w-10 h-10 rounded-full bg-sage/20 border border-sage/40 flex items-center justify-center font-serif font-bold text-sage text-lg">
+          A
+        </span>
         <div>
-          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-wide text-cream-50 leading-none">
-            AVALON WEB STUDIO
+          <span class="block font-serif font-bold text-lg sm:text-xl text-white tracking-tight group-hover:text-sage transition">
+            Avalon Web Studio
           </span>
-          <span class="block text-[11px] uppercase tracking-[0.18em] text-sage-300 mt-1">
-            Glastonbury &bull; Somerset
+          <span class="block text-[11px] uppercase tracking-widest text-sage/80">
+            Glastonbury • Somerset
           </span>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-cream-200">
-        <a href="#home" class="hover:text-gold-300 transition-colors">Home</a>
-        <a href="#what-we-do" class="hover:text-gold-300 transition-colors">What We Do</a>
-        <a href="#why-work-with-us" class="hover:text-gold-300 transition-colors">Why Work With Us</a>
-        <a href="#about-us" class="hover:text-gold-300 transition-colors">About Us</a>
-        <a href="#faqs" class="hover:text-gold-300 transition-colors">FAQs</a>
-        <a href="#lets-talk" class="ml-2 px-4 py-2.5 rounded-lg bg-gold-400 text-forest-950 font-semibold hover:bg-gold-300 transition-colors shadow-sm">
-          Let's Talk
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-cream/90">
+        <a href="#home" class="hover:text-sage transition">Home</a>
+        <a href="#what-we-do" class="hover:text-sage transition">What We Do</a>
+        <a href="#why-us" class="hover:text-sage transition">Why Work With Us</a>
+        <a href="#about" class="hover:text-sage transition">About Us</a>
+        <a href="#faqs" class="hover:text-sage transition">FAQs</a>
+        <a href="#lets-talk" class="bg-sage text-forest-dark hover:bg-sage-light font-bold px-5 py-2.5 rounded-full transition shadow-sm">
+          Let&rsquo;s Talk
         </a>
       </nav>
 
-      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-cream-100 hover:bg-forest-800">
+      <button id="mobileMenuBtn" aria-label="Open menu" class="md:hidden p-2 rounded-lg border border-white/20 text-sage">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
       </button>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden bg-forest-950 border-t border-gold-400/20 px-4 pt-3 pb-5 space-y-2 text-sm">
-      <a href="#home" class="block py-2 text-cream-100 hover:text-gold-300">Home</a>
-      <a href="#what-we-do" class="block py-2 text-cream-100 hover:text-gold-300">What We Do</a>
-      <a href="#why-work-with-us" class="block py-2 text-cream-100 hover:text-gold-300">Why Work With Us</a>
-      <a href="#about-us" class="block py-2 text-cream-100 hover:text-gold-300">About Us</a>
-      <a href="#faqs" class="block py-2 text-cream-100 hover:text-gold-300">FAQs</a>
-      <a href="#lets-talk" class="block mt-2 text-center py-2.5 rounded-lg bg-gold-400 text-forest-950 font-semibold">Let's Talk</a>
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-forest-dark border-t border-white/10 px-6 py-5 space-y-3 text-sm font-medium">
+      <a href="#home" class="block py-1.5 hover:text-sage">Home</a>
+      <a href="#what-we-do" class="block py-1.5 hover:text-sage">What We Do</a>
+      <a href="#why-us" class="block py-1.5 hover:text-sage">Why Work With Us</a>
+      <a href="#about" class="block py-1.5 hover:text-sage">About Us</a>
+      <a href="#faqs" class="block py-1.5 hover:text-sage">FAQs</a>
+      <a href="#lets-talk" class="block mt-2 text-center bg-sage text-forest-dark font-bold py-2.5 rounded-full">Let&rsquo;s Talk</a>
     </div>
   </header>
 
-  <section id="home" class="relative bg-forest-900 text-cream-100 overflow-hidden border-b border-gold-400/30">
-    <div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#c8b482_1px,transparent_1px)] [background-size:24px_24px]"></div>
-
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 lg:pt-14 lg:pb-24">
-      <div class="mb-12 rounded-2xl overflow-hidden border border-gold-400/40 shadow-2xl bg-forest-950">
-        <img
-          src="avalon-banner.png"
-          alt="Avalon Web Studio - Bespoke Websites & Business Cards, Zero Monthly Fees, Glastonbury & Somerset"
-          class="w-full max-h-[340px] object-cover object-center"
-        />
-      </div>
-
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-800/90 border border-gold-400/35 text-xs font-medium tracking-wider uppercase text-gold-300">
-            <span class="w-2 h-2 rounded-full bg-sage-400"></span>
-            Glastonbury &amp; Mid-Somerset Sole Traders
-          </div>
-
-          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-cream-50 leading-[1.1]">
-            Low-cost web presence for local businesses. <span class="text-gold-300 italic">No monthly fees!</span>
-          </h1>
-
-          <p class="text-base sm:text-lg text-cream-200/90 leading-relaxed max-w-2xl">
-            Bespoke, mobile-ready websites paired with matching QR-code business cards and your own web address—hosted for five full years with zero ongoing fees.
-          </p>
-
-          <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
-            <a href="#lets-talk" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-gold-400 text-forest-950 font-semibold text-sm sm:text-base hover:bg-gold-300 transition-all shadow-lg">
-              Request Your Free Preview
-            </a>
-            <a href="#what-we-do" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-forest-800/80 border border-gold-400/35 text-cream-100 font-medium text-sm sm:text-base hover:bg-forest-800 transition-all">
-              Explore Website &amp; Card Bundles
-            </a>
-          </div>
-
-          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gold-400/20">
-            <div>
-              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">£0/mo</p>
-              <p class="text-xs sm:text-sm text-sage-300 mt-0.5">Zero monthly fees</p>
-            </div>
-            <div>
-              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">5 Years</p>
-              <p class="text-xs sm:text-sm text-sage-300 mt-0.5">Domain &amp; hosting included</p>
-            </div>
-            <div>
-              <p class="font-serif text-2xl sm:text-3xl font-bold text-gold-300">2–5 Days</p>
-              <p class="text-xs sm:text-sm text-sage-300 mt-0.5">First draft turnaround</p>
-            </div>
-          </div>
+  <!-- 1. HOME / HERO SECTION -->
+  <section id="home" class="bg-willow-pattern text-white relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 sm:py-28 lg:py-32 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7">
+        <span class="inline-flex items-center gap-2 bg-white/10 border border-sage/30 text-sage text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-6">
+          Glastonbury &amp; Mid-Somerset Sole Traders
+        </span>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6 text-white">
+          Low-cost web presence for local businesses. <span class="text-sage italic font-normal">No monthly fees!</span>
+        </h1>
+        <p class="text-cream/90 text-base sm:text-lg leading-relaxed max-w-xl mb-9">
+          Bespoke, mobile-ready websites paired with matching QR-code business cards and your own <code class="text-sage font-semibold">.co.uk</code> web address—hosted for five full years with zero ongoing retainers.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#lets-talk" class="bg-sage hover:bg-sage-light text-forest-dark font-bold px-8 py-4 rounded-full text-center transition shadow-lg">
+            Request Your Free Preview
+          </a>
+          <a href="#what-we-do" class="border border-white/35 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-full text-center transition">
+            Explore Website &amp; Card Bundles
+          </a>
         </div>
 
-        <div class="lg:col-span-5 relative">
-          <div class="relative rounded-2xl bg-forest-800/70 p-4 border border-gold-400/30 shadow-2xl">
-            <img
-              src="steps-laptop.png"
-              alt="Steps Property Maintenance bespoke website displayed on a laptop on a carpenter workbench"
-              class="w-full rounded-xl object-cover shadow-md"
-            />
-            <div class="mt-4 grid grid-cols-12 gap-3 items-center bg-forest-950/90 p-3 rounded-xl border border-gold-400/25">
-              <img
-                src="steps-phone.png"
-                alt="Steps Property Maintenance mobile website and QR business cards"
-                class="col-span-5 h-20 w-full object-cover rounded-lg"
-              />
-              <div class="col-span-7">
-                <span class="text-[11px] uppercase tracking-wider text-sage-300 block">Live Client Site</span>
-                <a href="https://stepspropertymaintenance.co.uk" target="_blank" rel="noopener" class="text-sm font-semibold text-gold-300 hover:underline break-all">
-                  stepspropertymaintenance.co.uk &rarr;
-                </a>
-              </div>
-            </div>
+        <div class="mt-10 pt-8 border-t border-white/15 grid grid-cols-3 gap-4 max-w-lg text-xs sm:text-sm">
+          <div>
+            <span class="block font-serif text-xl sm:text-2xl font-bold text-sage">£0/mo</span>
+            <span class="text-cream/75">Zero monthly fees</span>
+          </div>
+          <div>
+            <span class="block font-serif text-xl sm:text-2xl font-bold text-sage">5 Years</span>
+            <span class="text-cream/75">.co.uk &amp; hosting included</span>
+          </div>
+          <div>
+            <span class="block font-serif text-xl sm:text-2xl font-bold text-sage">2&ndash;3 Days</span>
+            <span class="text-cream/75">First draft turnaround</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Layered Arched Editorial Composition -->
+      <div class="lg:col-span-5 relative">
+        <div class="relative mx-auto max-w-sm">
+          <div class="arch-frame overflow-hidden border-4 border-sage/40 shadow-2xl bg-forest">
+            <img src="steps-laptop.png" alt="Steps Property Maintenance bespoke website displayed on a laptop on a carpenter workbench" class="w-full aspect-[4/5] object-cover">
+          </div>
+          <div class="hidden sm:block absolute -bottom-6 -left-8 w-44 rounded-2xl overflow-hidden border-4 border-cream shadow-xl">
+            <img src="steps-phone.png" alt="Steps Property Maintenance mobile website and QR business cards" class="w-full aspect-[4/3] object-cover">
+          </div>
+          <div class="absolute -top-4 -right-3 bg-terracotta text-white px-4 py-2.5 rounded-2xl shadow-lg border border-white/20 text-xs font-semibold">
+            Live Client Site &rarr;
+            <a href="https://stepspropertymaintenance.co.uk/" target="_blank" rel="noopener" class="block underline text-sage-light hover:text-white mt-0.5">
+              stepspropertymaintenance.co.uk
+            </a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="what-we-do" class="py-16 sm:py-24 bg-cream-100">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-forest-700">What We Do</span>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-950 mt-2">
-          Websites &amp; Business Cards Bundle
-        </h2>
-        <p class="text-forest-900/80 text-base sm:text-lg mt-4 leading-relaxed">
-          Everything a sole trader or independent business needs to look established on site, online, and in your customer's pocket. Switch examples below to see how each bundle adapts to your trade.
+  <!-- 2. WHAT WE DO: WEBSITES & BUSINESS CARDS BUNDLE -->
+  <section id="what-we-do" class="bg-acanthus-pattern py-20 sm:py-28 px-4 sm:px-6 border-b border-stone-300/70">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-terracotta font-bold text-xs uppercase tracking-widest">What We Do</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-forest-dark mt-2">
+            Websites &amp; Business Cards Bundle
+          </h2>
+        </div>
+        <p class="text-stone-700 max-w-xl text-base leading-relaxed">
+          Everything a sole trader or independent business needs to look established on site, online, and in your customer&rsquo;s pocket. Switch examples below to see how each bundle adapts to your trade.
         </p>
       </div>
 
-      <div class="flex flex-wrap gap-2 mt-8" id="trade-tabs">
-        <button data-trade="carpentry" class="trade-tab active px-4 py-2 rounded-full text-sm font-semibold bg-forest-900 text-cream-100 border border-forest-900 transition-all">
+      <!-- Interactive Trade Switcher Tabs -->
+      <div class="flex flex-wrap gap-2.5 mb-10" role="tablist" aria-label="Client Bundle Showcase">
+        <button type="button" data-trade="property" class="trade-tab active-tab bg-forest-dark text-white font-semibold text-sm px-5 py-2.5 rounded-full transition shadow-sm">
           Property Maintenance (Live Site)
         </button>
-        <button data-trade="garden" class="trade-tab px-4 py-2 rounded-full text-sm font-medium bg-cream-50 text-forest-900 border border-forest-900/20 hover:border-forest-900 transition-all">
+        <button type="button" data-trade="garden" class="trade-tab bg-white/90 hover:bg-white text-forest-dark border border-stone-300 font-semibold text-sm px-5 py-2.5 rounded-full transition">
           Garden &amp; Landscaping
         </button>
-        <button data-trade="plumbing" class="trade-tab px-4 py-2 rounded-full text-sm font-medium bg-cream-50 text-forest-900 border border-forest-900/20 hover:border-forest-900 transition-all">
+        <button type="button" data-trade="plumbing" class="trade-tab bg-white/90 hover:bg-white text-forest-dark border border-stone-300 font-semibold text-sm px-5 py-2.5 rounded-full transition">
           Plumbing &amp; Heating
         </button>
-        <button data-trade="beauty" class="trade-tab px-4 py-2 rounded-full text-sm font-medium bg-cream-50 text-forest-900 border border-forest-900/20 hover:border-forest-900 transition-all">
+        <button type="button" data-trade="salon" class="trade-tab bg-white/90 hover:bg-white text-forest-dark border border-stone-300 font-semibold text-sm px-5 py-2.5 rounded-full transition">
           Hair &amp; Beauty Studio
         </button>
-        <button data-trade="joinery" class="trade-tab px-4 py-2 rounded-full text-sm font-medium bg-cream-50 text-forest-900 border border-forest-900/20 hover:border-forest-900 transition-all">
+        <button type="button" data-trade="carpentry" class="trade-tab bg-white/90 hover:bg-white text-forest-dark border border-stone-300 font-semibold text-sm px-5 py-2.5 rounded-full transition">
           Bespoke Carpentry
         </button>
       </div>
 
-      <div class="mt-8 bg-cream-50 rounded-3xl border border-forest-900/15 shadow-xl overflow-hidden">
-        <div class="grid lg:grid-cols-12">
-          <div class="lg:col-span-7 bg-forest-900 p-6 sm:p-8 flex flex-col justify-between gap-5">
-            <div class="grid sm:grid-cols-2 gap-4 items-center">
-              <img
-                id="trade-laptop-img"
-                src="steps-laptop.png"
-                alt="Steps Property Maintenance website on laptop"
-                class="w-full h-56 object-cover rounded-xl border border-gold-400/30 shadow-md"
-              />
-              <img
-                id="trade-phone-img"
-                src="steps-phone.png"
-                alt="Steps Property Maintenance mobile website and QR code business cards"
-                class="w-full h-56 object-cover rounded-xl border border-gold-400/30 shadow-md"
-              />
-            </div>
+      <!-- Dynamic Layered Showcase Stage -->
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left: Overlapping Laptop + Phone & QR Cards Visuals -->
+        <div class="lg:col-span-7 relative pb-8 sm:pb-12">
+          <div class="rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-stone-200">
+            <img id="tradeLaptopImg" src="steps-laptop.png" alt="Steps Property Maintenance website on laptop" class="w-full aspect-[16/11] object-cover transition duration-300">
+          </div>
+          <div class="w-44 sm:w-60 rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-stone-200 -mt-16 sm:-mt-28 ml-auto mr-3 sm:mr-6 relative z-10">
+            <img id="tradePhoneImg" src="steps-phone.png" alt="Steps Property Maintenance mobile website and QR code business cards" class="w-full aspect-[4/4] object-cover transition duration-300">
+          </div>
+        </div>
 
-            <div id="trade-live-bar" class="flex flex-wrap items-center justify-between gap-3 bg-forest-950/90 px-4 py-3 rounded-xl border border-gold-400/25">
-              <div>
-                <span class="text-[11px] uppercase tracking-wider text-sage-300 block">View Live Example</span>
-                <span id="trade-domain" class="text-sm font-semibold text-cream-100">stepspropertymaintenance.co.uk</span>
-              </div>
-              <a id="trade-link" href="https://stepspropertymaintenance.co.uk" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-gold-400 text-forest-950 text-xs font-bold uppercase tracking-wider hover:bg-gold-300 transition-colors">
-                Visit Live Site &#8599;
-              </a>
-            </div>
+        <!-- Right: Bundle Details & Live Link -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="inline-flex items-center gap-2 bg-forest/10 text-forest-dark text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+            <span id="tradeBadge">Featured Glastonbury Client</span>
           </div>
 
-          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+          <h3 id="tradeTitle" class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">
+            Steps Property Maintenance
+          </h3>
+
+          <p id="tradeDesc" class="text-stone-700 leading-relaxed text-sm sm:text-base">
+            Bespoke carpentry, period property care, and structural timberwork in Glastonbury. Built with a fast-loading single-page site, direct WhatsApp quote form, and matching matte black &amp; gold QR-code business cards.
+          </p>
+
+          <!-- Live Site Banner (Shown for Steps Property Maintenance) -->
+          <div id="liveSiteBox" class="bg-forest-dark text-white rounded-2xl p-5 shadow-md flex items-center justify-between gap-4">
             <div>
-              <span id="trade-badge" class="inline-block px-3 py-1 rounded-full bg-sage-300/35 text-forest-900 text-xs font-semibold">
-                Featured Glastonbury Client
-              </span>
-              <h3 id="trade-title" class="font-serif text-2xl sm:text-3xl font-bold text-forest-950 mt-3">
-                Steps Property Maintenance
-              </h3>
-              <p id="trade-desc" class="text-sm sm:text-base text-forest-900/80 mt-3 leading-relaxed">
-                Bespoke carpentry, period property care, and structural timberwork in Glastonbury. Built with a fast-loading single-page site, direct WhatsApp quote form, and matching matte black &amp; gold QR-code business cards.
-              </p>
-
-              <div class="mt-6 pt-6 border-t border-forest-900/10">
-                <h4 class="text-xs font-bold uppercase tracking-wider text-forest-800 mb-3">
-                  Included in Every Bundle:
-                </h4>
-                <ul class="space-y-2.5 text-sm text-forest-900/90">
-                  <li class="flex items-start gap-2.5">
-                    <span class="text-forest-700 font-bold">&#10003;</span>
-                    <span><strong>Custom Logo &amp; Brand Palette</strong> tailored to your trade and local area</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="text-forest-700 font-bold">&#10003;</span>
-                    <span><strong>Mobile-First Website</strong> with direct call &amp; WhatsApp enquiry buttons</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="text-forest-700 font-bold">&#10003;</span>
-                    <span><strong>Your Own Domain &amp; 5 Years Hosting</strong> included upfront</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <span class="text-forest-700 font-bold">&#10003;</span>
-                    <span><strong>Matching QR-Code Business Cards</strong> linking straight to your website</span>
-                  </li>
-                </ul>
-              </div>
+              <span class="block text-[11px] uppercase tracking-wider text-sage font-semibold">View Live Example</span>
+              <span class="font-serif font-bold text-base sm:text-lg">stepspropertymaintenance.co.uk</span>
             </div>
+            <a href="https://stepspropertymaintenance.co.uk/" target="_blank" rel="noopener" class="shrink-0 bg-sage hover:bg-sage-light text-forest-dark font-bold text-xs sm:text-sm px-4 py-2.5 rounded-full transition">
+              Visit Live Site &nearr;
+            </a>
+          </div>
 
-            <div class="mt-8">
-              <a href="#lets-talk" class="block w-full text-center py-3 px-5 rounded-xl bg-forest-900 text-cream-100 font-semibold text-sm hover:bg-forest-800 transition-colors">
-                Request a Free Preview for Your Trade
-              </a>
-            </div>
+          <!-- What's Included Checklist -->
+          <div class="bg-white/85 backdrop-blur-xs rounded-2xl p-6 border border-stone-300/80 space-y-3">
+            <h4 class="font-serif font-bold text-forest-dark text-base">Included in Every Bundle:</h4>
+            <ul class="space-y-2.5 text-sm text-stone-700">
+              <li class="flex items-start gap-2.5">
+                <span class="text-terracotta font-bold">&#10003;</span>
+                <span><strong>Custom Logo &amp; Brand Palette</strong> tailored to your trade and local area</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-terracotta font-bold">&#10003;</span>
+                <span><strong>Mobile-First Website</strong> with direct call &amp; WhatsApp enquiry buttons</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-terracotta font-bold">&#10003;</span>
+                <span><strong>Your Own <code class="text-forest-dark font-semibold">.co.uk</code> Domain &amp; 5 Years Hosting</strong> included upfront</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-terracotta font-bold">&#10003;</span>
+                <span><strong>Matching QR-Code Business Cards</strong> linking straight to your website</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="why-work-with-us" class="py-16 sm:py-24 bg-forest-900 text-cream-100 border-y border-gold-400/25">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-300">Why Work With Us</span>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-cream-50 mt-2">
+  <!-- 3. WHY WORK WITH US -->
+  <section id="why-us" class="bg-acorn-pattern text-white py-20 sm:py-28 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="max-w-2xl mb-14">
+        <span class="text-sage font-bold text-xs uppercase tracking-widest">Why Work With Us</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 mb-4">
           Tailored to your business—with zero risk upfront
         </h2>
-        <p class="text-cream-200/90 text-base sm:text-lg mt-4 leading-relaxed">
-          Most web developers and agencies charge £500+ upfront plus £40–£80 monthly fees for templates you never own. We keep things straightforward, honest, and built for real-world trades.
+        <p class="text-cream/90 text-base sm:text-lg leading-relaxed">
+          Most web agencies lock local sole traders into £40&ndash;£80 monthly retainers for templates you never own. We keep things straightforward, honest, and built for real-world trades.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6 mt-12">
-        <div class="bg-forest-800/70 border border-gold-400/25 rounded-2xl p-6 sm:p-7">
-          <span class="font-serif text-3xl font-bold text-gold-300">01</span>
-          <h3 class="font-serif text-2xl font-bold text-cream-50 mt-3">
-            Free, No-Obligation Preview
-          </h3>
-          <p class="text-sm text-cream-200/85 mt-3 leading-relaxed">
-            Tell us your business name, trade, and phone number. We'll put together a working visual preview so you can see how your site and cards look before spending a penny.
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-black/25 backdrop-blur-xs border border-white/15 rounded-3xl p-8">
+          <span class="inline-block font-serif text-3xl font-bold text-sage mb-4">01</span>
+          <h3 class="font-serif text-xl font-bold mb-3">Free, No-Obligation Preview</h3>
+          <p class="text-cream/85 text-sm leading-relaxed">
+            Tell us your business name, trade, and phone number. We&rsquo;ll put together a working visual preview so you can see how your site and cards look before spending a penny.
           </p>
         </div>
 
-        <div class="bg-forest-800/70 border border-gold-400/25 rounded-2xl p-6 sm:p-7">
-          <span class="font-serif text-3xl font-bold text-gold-300">02</span>
-          <h3 class="font-serif text-2xl font-bold text-cream-50 mt-3">
-            5 Years With Zero Monthly Fees
-          </h3>
-          <p class="text-sm text-cream-200/85 mt-3 leading-relaxed">
-            One single payment covers your website build, your web address, and fast UK-ready hosting for five full years—no surprise direct debits.
+        <div class="bg-black/25 backdrop-blur-xs border border-white/15 rounded-3xl p-8">
+          <span class="inline-block font-serif text-3xl font-bold text-sage mb-4">02</span>
+          <h3 class="font-serif text-xl font-bold mb-3">5 Years With Zero Monthly Fees</h3>
+          <p class="text-cream/85 text-sm leading-relaxed">
+            One single payment covers your website build, your <code class="text-sage">.co.uk</code> web address, and fast UK-ready hosting for five full years—no surprise direct debits.
           </p>
         </div>
 
-        <div class="bg-forest-800/70 border border-gold-400/25 rounded-2xl p-6 sm:p-7">
-          <span class="font-serif text-3xl font-bold text-gold-300">03</span>
-          <h3 class="font-serif text-2xl font-bold text-cream-50 mt-3">
-            Print &amp; Digital That Match
-          </h3>
-          <p class="text-sm text-cream-200/85 mt-3 leading-relaxed">
+        <div class="bg-black/25 backdrop-blur-xs border border-white/15 rounded-3xl p-8">
+          <span class="inline-block font-serif text-3xl font-bold text-sage mb-4">03</span>
+          <h3 class="font-serif text-xl font-bold mb-3">Print &amp; Digital That Match</h3>
+          <p class="text-cream/85 text-sm leading-relaxed">
             Hand a customer a thick, custom-designed business card with a scannable QR code that opens the exact same brand on their phone in seconds.
           </p>
         </div>
       </div>
-
-      <div class="mt-12 bg-forest-950/90 border border-gold-400/30 rounded-3xl p-6 sm:p-8 grid lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-6">
-          <img
-            src="arden-laptop.png"
-            alt="Arden Garden Studios laptop mockup by Avalon Web Studio"
-            class="w-full rounded-2xl border border-gold-400/25 shadow-lg object-cover"
-          />
-        </div>
-        <div class="lg:col-span-6 space-y-4">
-          <img
-            src="aws-logo.png"
-            alt="Avalon Web Studio Crest"
-            class="w-16 h-16 rounded-full border border-gold-400/40 object-cover"
-            onerror="this.style.display='none'"
-          />
-          <blockquote class="font-serif text-2xl sm:text-3xl italic text-cream-50 leading-snug">
-            “Built right here in Glastonbury to help Somerset tradespeople win local work.”
-          </blockquote>
-          <p class="text-sm text-sage-300">
-            Avalon Web Studio &bull; Bespoke Websites &amp; QR Business Cards
-          </p>
-        </div>
-      </div>
     </div>
   </section>
 
-  <section id="about-us" class="py-16 sm:py-24 bg-cream-100">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 items-center">
-        <div class="lg:col-span-7 space-y-5">
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-forest-700">About Us</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-950">
-            A local service for local businesses
-          </h2>
-          <p class="text-base sm:text-lg text-forest-900/85 leading-relaxed">
-            Based in Glastonbury, <strong>Avalon Web Studio</strong> works directly with sole traders, carpenters, gardeners, plumbers, salons, and independent shops across Mid-Somerset—including Street, Wells, Shepton Mallet, and Somerton.
-          </p>
-          <p class="text-base text-forest-900/80 leading-relaxed">
-            You don't need a complicated e-commerce platform or an expensive monthly marketing contract. You need a sharp, trustworthy website that loads instantly on a customer's mobile, shows off your real work, and makes it effortless to call or message you.
-          </p>
-        </div>
-
-        <div class="lg:col-span-5 space-y-4">
-          <div class="bg-cream-50 border border-forest-900/15 rounded-2xl p-6 shadow-sm">
-            <h3 class="font-serif text-xl font-bold text-forest-950">Direct, Personal Support</h3>
-            <p class="text-sm text-forest-900/80 mt-1.5 leading-relaxed">
-              Deal directly with your designer in Glastonbury—no call centres or ticket queues.
+  <!-- 4. ABOUT US -->
+  <section id="about" class="bg-cream py-20 sm:py-28 px-4 sm:px-6 border-b border-stone-300/70">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5 order-2 lg:order-1">
+        <div class="relative max-w-md mx-auto">
+          <div class="arch-frame overflow-hidden border-4 border-forest/20 shadow-xl">
+            <img src="arden-laptop.png" alt="Arden Garden Studios laptop mockup by Avalon Web Studio" class="w-full aspect-[4/5] object-cover">
+          </div>
+          <div class="bg-forest-dark text-white rounded-2xl p-5 shadow-xl -mt-12 mx-4 relative z-10 border border-sage/30">
+            <p class="font-serif italic text-base text-sage-light">
+              &ldquo;Built right here in Glastonbury to help Somerset tradespeople win local work without agency bloat.&rdquo;
             </p>
           </div>
-          <div class="bg-cream-50 border border-forest-900/15 rounded-2xl p-6 shadow-sm">
-            <h3 class="font-serif text-xl font-bold text-forest-950">Built to Load Fast</h3>
-            <p class="text-sm text-forest-900/80 mt-1.5 leading-relaxed">
-              Lightweight, clean pages hosted on global edge servers so customers never wait.
-            </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+        <span class="text-terracotta font-bold text-xs uppercase tracking-widest">About Us</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-forest-dark leading-tight">
+          A local service for local businesses
+        </h2>
+        <p class="text-stone-700 text-base sm:text-lg leading-relaxed">
+          Based in Glastonbury, <strong>Avalon Web Studio</strong> works directly with sole traders, carpenters, gardeners, plumbers, salons, and independent shops across Mid-Somerset—including Street, Wells, Shepton Mallet, and Somerton.
+        </p>
+        <p class="text-stone-700 text-base leading-relaxed">
+          You don&rsquo;t need a bloated e-commerce platform or an expensive monthly marketing contract. You need a sharp, trustworthy website that loads instantly on a customer&rsquo;s mobile, shows off your real work, and makes it effortless to call or message you.
+        </p>
+
+        <div class="pt-4 grid sm:grid-cols-2 gap-4">
+          <div class="bg-white rounded-2xl p-5 border border-stone-200">
+            <span class="font-serif font-bold text-forest-dark block text-lg mb-1">Direct, Personal Support</span>
+            <p class="text-stone-600 text-sm">Deal directly with your designer in Glastonbury—no call centres or ticket queues.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-5 border border-stone-200">
+            <span class="font-serif font-bold text-forest-dark block text-lg mb-1">Built to Load Fast</span>
+            <p class="text-stone-600 text-sm">Lightweight, clean pages hosted on global edge servers so customers never wait.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="faqs" class="py-16 sm:py-24 bg-cream-200/60 border-t border-forest-900/10">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-forest-700">Clear &amp; Transparent</span>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-950 mt-2">
+  <!-- 5. FAQS SECTION (INSPIRED BY YOUR BOTANICAL ACANTHUS FAQ SLIDE) -->
+  <section id="faqs" class="bg-acanthus-pattern py-20 sm:py-28 px-4 sm:px-6 border-b border-stone-300/70">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="text-terracotta font-bold text-xs uppercase tracking-widest">Clear &amp; Transparent</span>
+        <h2 class="font-serif text-4xl sm:text-5xl font-bold text-forest-dark mt-2">
           FAQs
         </h2>
-        <p class="text-forest-900/80 text-base mt-3">
+        <p class="text-stone-700 mt-3 text-base">
           Everything you need to know about our 5-year hosting, design tweaks, and business card bundles.
         </p>
       </div>
 
-      <div class="mt-10 space-y-3.5">
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>Are there really no monthly fees?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            None at all. Your payment is a <strong>single one-off cost</strong>—<strong>£300 for 5 years for a .co.uk</strong> or <strong>£350 for 5 years for a .com</strong>—that covers your website build, your web address, and full hosting for five full years.
-          </div>
-        </div>
+      <!-- Frosted Editorial Card Matching Your Acanthus Slide -->
+      <div class="bg-white/85 backdrop-blur-md rounded-3xl p-6 sm:p-10 shadow-xl border border-stone-300/80 divide-y divide-stone-200/90">
 
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>What happens after the 5 years are up?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            Near the end of your 5-year term, you can renew for another multi-year block at a low flat rate—or take full control of your domain with zero lock-in.
-          </div>
-        </div>
-
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>What if I want changes made before it goes live?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            Every package includes <strong>2 rounds of design tweaks</strong> before we launch your site or send your cards to print.
-          </div>
-        </div>
-
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>What if I change my phone number or want new photos added later?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            After launch, small text updates (like a new mobile number or extra service) or up to 5 photo swaps can be done anytime for a simple <strong>£20 one-off edit fee</strong>. Extra gallery sections are <strong>+£25</strong> (per 10 photos), and business card reprints are <strong>£50 for 500 delivered</strong>.
-          </div>
-        </div>
-
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>Do you build online shops (e-commerce)?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            No—these packages are built specifically for clean, fast service websites (showcasing your services, photos, reviews, and contact details) and zero monthly fees.
-          </div>
-        </div>
-
-        <div class="faq-item bg-cream-50 border border-forest-900/15 rounded-2xl overflow-hidden">
-          <button class="faq-btn w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest-950 hover:bg-cream-100/70 transition-colors">
-            <span>How long does it take to go live?</span>
-            <span class="faq-icon text-xl font-bold text-forest-700">+</span>
-          </button>
-          <div class="faq-answer hidden px-6 pb-5 text-sm sm:text-base text-forest-900/85 leading-relaxed border-t border-forest-900/10 pt-3.5">
-            Once you send over your details, your first draft is usually ready within <strong>2–5 days</strong>, and your printed business cards arrive within roughly a week of final approval.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="lets-talk" class="py-16 sm:py-24 bg-forest-900 text-cream-100 border-t border-gold-400/30">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-10 items-start">
-        <div class="lg:col-span-5 space-y-6">
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-300">Let's Talk</span>
-          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream-50 leading-tight">
-            See your business online before you pay a penny
-          </h2>
-          <p class="text-cream-200/90 text-sm sm:text-base leading-relaxed">
-            Send over a few quick details about your business and we'll create a free, no-obligation preview of your website and matching QR business card.
+        <!-- FAQ 1 -->
+        <details class="group py-5 first:pt-0" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              Are there really no monthly fees?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            None at all. Your payment is a <strong>single one-off cost</strong> that covers your website build, your <code class="text-forest-dark font-semibold">.co.uk</code> web address, and full hosting for five full years.
           </p>
+        </details>
 
-          <div class="space-y-4 pt-4 border-t border-gold-400/20 text-sm">
-            <div>
-              <span class="block text-xs uppercase tracking-wider text-sage-300">Studio Location</span>
-              <span class="font-semibold text-cream-50">Glastonbury, Somerset (BA6)</span>
-            </div>
-            <div>
-              <span class="block text-xs uppercase tracking-wider text-sage-300">Web Address</span>
-              <span class="font-semibold text-gold-300">avalonwebstudio.co.uk</span>
-            </div>
-            <div>
-              <span class="block text-xs uppercase tracking-wider text-sage-300">5-Year All-In Pricing</span>
-              <span class="font-semibold text-cream-50">£300 (.co.uk) &bull; £350 (.com) — Zero Monthly Fees</span>
-            </div>
-          </div>
-        </div>
+        <!-- FAQ 2 -->
+        <details class="group py-5" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              What happens after the 5 years are up?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            Near the end of your 5-year term, you can renew for another multi-year block at a low flat rate&mdash;or take full control of your <code class="text-forest-dark font-semibold">.co.uk</code> domain with zero lock-in.
+          </p>
+        </details>
 
-        <div class="lg:col-span-7 bg-cream-50 text-forest-950 rounded-3xl p-6 sm:p-8 shadow-2xl border border-gold-400/30">
-          <form id="preview-form" class="space-y-4">
-            <div class="grid sm:grid-cols-2 gap-4">
-              <div>
-                <label for="your-name" class="block text-xs font-bold uppercase tracking-wider text-forest-900 mb-1.5">Your Name *</label>
-                <input type="text" id="your-name" name="name" required placeholder="e.g. Tom Bennett" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
-              </div>
-              <div>
-                <label for="business-name" class="block text-xs font-bold uppercase tracking-wider text-forest-900 mb-1.5">Business Name *</label>
-                <input type="text" id="business-name" name="business" required placeholder="e.g. Bennett Carpentry" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
-              </div>
-            </div>
+        <!-- FAQ 3 -->
+        <details class="group py-5" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              What if I want changes made before it goes live?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            Every package includes <strong>2 rounds of design tweaks</strong> before we launch your site or send your cards to print. If you ever want a complete redesign from scratch in a different style, that is available for a <strong>&pound;50 re-design fee</strong>.
+          </p>
+        </details>
 
-            <div class="grid sm:grid-cols-2 gap-4">
-              <div>
-                <label for="contact-info" class="block text-xs font-bold uppercase tracking-wider text-forest-900 mb-1.5">Phone or Email *</label>
-                <input type="text" id="contact-info" name="contact" required placeholder="07700 900077 or email" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900" />
-              </div>
-              <div>
-                <label for="interest" class="block text-xs font-bold uppercase tracking-wider text-forest-900 mb-1.5">What Are You Interested In?</label>
-                <select id="interest" name="interest" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900">
-                  <option value="Free No-Obligation Preview First">Free No-Obligation Preview First</option>
-                  <option value="Website + QR Business Cards (.co.uk – £300 / 5 yrs)">Website + QR Business Cards (.co.uk – £300 / 5 yrs)</option>
-                  <option value="Website + QR Business Cards (.com – £350 / 5 yrs)">Website + QR Business Cards (.com – £350 / 5 yrs)</option>
-                  <option value="Website Only (5 Years Hosting)">Website Only (5 Years Hosting)</option>
-                </select>
-              </div>
-            </div>
+        <!-- FAQ 4 -->
+        <details class="group py-5" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              What if I change my phone number or want new photos added later?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            After launch, small text updates (like a new mobile number or extra service) or up to 5 photo swaps can be done anytime for a simple <strong>&pound;20 one-off edit fee</strong>. Extra gallery sections are <strong>+&pound;25</strong> (per 10 photos), and business card reprints are <strong>&pound;50 for 500 delivered</strong>.
+          </p>
+        </details>
 
-            <div>
-              <label for="trade-details" class="block text-xs font-bold uppercase tracking-wider text-forest-900 mb-1.5">Tell Us About Your Trade &amp; Area</label>
-              <textarea id="trade-details" name="details" rows="3" placeholder="What services do you offer and which towns/villages do you cover?" class="w-full px-4 py-3 rounded-xl bg-cream-100 border border-forest-900/20 text-sm focus:outline-none focus:border-forest-900"></textarea>
-            </div>
+        <!-- FAQ 5 -->
+        <details class="group py-5" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              Do you build online shops (e-commerce)?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            No&mdash;these packages are built specifically for clean, fast service websites (showcasing your services, photos, reviews, and contact details) and zero monthly fees.
+          </p>
+        </details>
 
-            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-forest-900 text-cream-100 font-semibold text-sm sm:text-base hover:bg-forest-800 transition-colors shadow-md">
-              Send Request via WhatsApp
-            </button>
+        <!-- FAQ 6 -->
+        <details class="group py-5 last:pb-0" open>
+          <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif font-bold text-lg sm:text-xl text-forest-dark">
+            <span class="flex items-center gap-3">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0"></span>
+              How long does it take to go live?
+            </span>
+            <span class="text-terracotta font-sans text-2xl font-normal group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-3 pl-5 text-stone-700 text-sm sm:text-base leading-relaxed">
+            Once you send over your details, your first draft is usually ready within <strong>2&ndash;3 days</strong>, and your printed business cards arrive within roughly a week of final approval.
+          </p>
+        </details>
 
-            <p id="form-feedback" class="hidden text-sm text-forest-900 bg-sage-300/35 border border-forest-900/15 rounded-xl p-3.5">
-              Opening WhatsApp with your details! If WhatsApp does not open automatically, please check your pop-up blocker.
-            </p>
-          </form>
-        </div>
       </div>
     </div>
   </section>
 
-  <footer class="bg-forest-950 text-cream-200 border-t border-gold-400/25 py-10">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-3">
-        <img
-          src="aws-logo.png"
-          alt="Avalon Web Studio Logo"
-          class="w-10 h-10 rounded-full border border-gold-400/40 object-cover"
-          onerror="this.style.display='none'"
-        />
-        <div>
-          <span class="font-serif text-lg font-bold text-cream-50">Avalon Web Studio</span>
-          <span class="text-xs text-sage-300 block sm:inline sm:ml-2">&bull; Glastonbury, Somerset</span>
+  <!-- 6. LET'S TALK / FREE PREVIEW REQUEST -->
+  <section id="lets-talk" class="bg-willow-pattern text-white py-20 sm:py-28 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 space-y-6">
+        <span class="text-sage font-bold text-xs uppercase tracking-widest">Let&rsquo;s Talk</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+          See your business online before you pay a penny
+        </h2>
+        <p class="text-cream/90 text-sm sm:text-base leading-relaxed">
+          Send over a few quick details about your business and we&rsquo;ll create a free, no-obligation preview of your website and matching QR business card.
+        </p>
+
+        <div class="space-y-4 pt-2 text-sm">
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+            <span class="block text-sage text-xs uppercase font-bold tracking-wider mb-1">Studio Location</span>
+            <span class="text-white font-medium">Glastonbury, Somerset (BA6)</span>
+          </div>
+          <div class="bg-white/10 border border-white/15 rounded-2xl p-4">
+            <span class="block text-sage text-xs uppercase font-bold tracking-wider mb-1">Web Address</span>
+            <span class="text-white font-medium">avalonwebstudio.co.uk</span>
+          </div>
         </div>
       </div>
 
-      <nav class="flex flex-wrap justify-center gap-5 text-xs sm:text-sm text-cream-200/80">
-        <a href="#home" class="hover:text-gold-300">Home</a>
-        <a href="#what-we-do" class="hover:text-gold-300">What We Do</a>
-        <a href="#why-work-with-us" class="hover:text-gold-300">Why Work With Us</a>
-        <a href="#about-us" class="hover:text-gold-300">About Us</a>
-        <a href="#faqs" class="hover:text-gold-300">FAQs</a>
-      </nav>
+      <div class="lg:col-span-7 bg-cream text-stone-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+        <form id="previewForm" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="clientName" class="block text-xs font-bold uppercase text-stone-600 mb-1">Your Name *</label>
+              <input type="text" id="clientName" required placeholder="e.g. Tom Clarke" class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm focus:outline-none focus:border-forest">
+            </div>
+            <div>
+              <label for="businessName" class="block text-xs font-bold uppercase text-stone-600 mb-1">Business Name *</label>
+              <input type="text" id="businessName" required placeholder="e.g. Mendips Plumbing" class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm focus:outline-none focus:border-forest">
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="contactInfo" class="block text-xs font-bold uppercase text-stone-600 mb-1">Phone or Email *</label>
+              <input type="text" id="contactInfo" required placeholder="e.g. 07700 900123" class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm focus:outline-none focus:border-forest">
+            </div>
+            <div>
+              <label for="bundleInterest" class="block text-xs font-bold uppercase text-stone-600 mb-1">What Are You Interested In?</label>
+              <select id="bundleInterest" class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm focus:outline-none focus:border-forest">
+                <option value="Website + QR Business Cards Bundle">Website + QR Business Cards Bundle</option>
+                <option value="Website Only (5 Years Hosting)">Website Only (5 Years Hosting)</option>
+                <option value="Free No-Obligation Preview First">Free No-Obligation Preview First</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="notes" class="block text-xs font-bold uppercase text-stone-600 mb-1">Tell Us About Your Trade &amp; Area</label>
+            <textarea id="notes" rows="3" placeholder="What services do you offer, and which towns/villages do you cover?" class="w-full rounded-xl border border-stone-300 bg-white px-4 py-3 text-sm focus:outline-none focus:border-forest"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-forest-dark hover:bg-forest text-white font-bold py-4 rounded-xl transition shadow-md text-sm sm:text-base">
+            Request My Free Preview
+          </button>
+
+          <p id="formFeedback" class="hidden text-center text-sm font-medium text-forest-dark bg-sage/40 border border-forest/20 rounded-xl p-3">
+            Thank you! Your preview request summary has been prepared. (Connect your studio email or WhatsApp number in the script to receive instant submissions.)
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-forest-dark text-cream/75 text-xs py-8 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="font-serif font-bold text-white text-sm">Avalon Web Studio</span>
+        <span>&bull; Glastonbury, Somerset</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5">
+        <a href="#home" class="hover:text-sage transition">Home</a>
+        <a href="#what-we-do" class="hover:text-sage transition">What We Do</a>
+        <a href="#why-us" class="hover:text-sage transition">Why Work With Us</a>
+        <a href="#about" class="hover:text-sage transition">About Us</a>
+        <a href="#faqs" class="hover:text-sage transition">FAQs</a>
+      </div>
     </div>
   </footer>
 
   <script>
-    // REPLACE THIS NUMBER WITH YOUR STUDIO WHATSAPP NUMBER (country code + number, no + or spaces)
-    const STUDIO_WHATSAPP_NUMBER = '447700900077';
-
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    menuBtn.addEventListener('click', () => {
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
     });
 
+    // Interactive Trade Bundle Switcher
     const trades = {
-      carpentry: {
-        badge: 'Featured Glastonbury Client',
+      property: {
+        badge: 'Featured Glastonbury Client • Live Site',
         title: 'Steps Property Maintenance',
         desc: 'Bespoke carpentry, period property care, and structural timberwork in Glastonbury. Built with a fast-loading single-page site, direct WhatsApp quote form, and matching matte black & gold QR-code business cards.',
-        domain: 'stepspropertymaintenance.co.uk',
-        link: 'https://stepspropertymaintenance.co.uk',
-        showLink: true,
         laptop: 'steps-laptop.png',
-        phone: 'steps-phone.png'
+        phone: 'steps-phone.png',
+        liveUrl: 'https://stepspropertymaintenance.co.uk/',
+        liveLabel: 'stepspropertymaintenance.co.uk'
       },
       garden: {
-        badge: 'Somerset Trade Example',
-        title: 'Arden Garden Studios & Landscaping',
-        desc: 'Hedge cutting, fencing, turfing, and seasonal garden maintenance across Glastonbury and Street. Includes before-and-after project galleries and one-tap mobile quote requests.',
-        domain: 'Example Bundle Preview',
-        link: '#lets-talk',
-        showLink: false,
+        badge: 'Garden & Landscaping Concept',
+        title: 'Arden Garden Studios',
+        desc: 'Designed for independent landscapers and garden maintenance sole traders. Showcases seasonal border care, patio galleries, and instant quote requests paired with natural sage-and-cream QR cards.',
         laptop: 'arden-laptop.png',
-        phone: 'steps-phone.png'
+        phone: 'arden-phone.png',
+        liveUrl: '',
+        liveLabel: ''
       },
       plumbing: {
-        badge: 'Somerset Trade Example',
-        title: 'Tor & Vale Plumbing & Heating',
-        desc: 'Emergency call-outs, boiler servicing, and bathroom installations across Mid-Somerset. Designed for high-speed mobile loading with an instant emergency click-to-call header.',
-        domain: 'Example Bundle Preview',
-        link: '#lets-talk',
-        showLink: false,
-        laptop: 'steps-laptop.png',
-        phone: 'steps-phone.png'
+        badge: 'Plumbing & Heating Concept',
+        title: 'Mendips Plumbing & Heating',
+        desc: 'Clean, high-trust layout for local heating engineers and emergency callout plumbers across Somerset, complete with one-tap mobile calling and sturdy burgundy-and-cream QR business cards.',
+        laptop: 'mendips-laptop.png',
+        phone: 'mendips-phone.png',
+        liveUrl: '',
+        liveLabel: ''
       },
-      beauty: {
-        badge: 'Independent Studio Example',
-        title: 'Avalon Botanical Hair & Beauty',
-        desc: 'Clean treatment menus, clear pricing, and direct WhatsApp or phone booking links—paired with luxury sage & gold QR business cards for your reception desk.',
-        domain: 'Example Bundle Preview',
-        link: '#lets-talk',
-        showLink: false,
-        laptop: 'arden-laptop.png',
-        phone: 'steps-phone.png'
+      salon: {
+        badge: 'Hair & Beauty Concept',
+        title: 'Verve Hair Studio',
+        desc: 'Editorial styling menu, appointment booking links, and warm terracotta-and-navy branding carried seamlessly from desktop and mobile screens onto tactile matte business cards.',
+        laptop: 'verve-laptop.png',
+        phone: 'verve-phone.png',
+        liveUrl: '',
+        liveLabel: ''
       },
-      joinery: {
-        badge: 'Somerset Craft Example',
-        title: 'Mendip Bespoke Joinery',
-        desc: 'Handcrafted alcove shelving, fitted wardrobes, and oak staircases showcased in a crisp portfolio layout that turns local word-of-mouth referrals into booked quotes.',
-        domain: 'Example Bundle Preview',
-        link: '#lets-talk',
-        showLink: false,
-        laptop: 'steps-laptop.png',
-        phone: 'steps-phone.png'
+      carpentry: {
+        badge: 'Bespoke Joinery Concept',
+        title: 'Peter Clay — Carpentry & Joinery',
+        desc: 'Craftsman-focused showcase for bespoke staircases, timber framing, and property refurbishment in Glastonbury, paired with crisp minimalist QR cards for site visits.',
+        laptop: 'peter-laptop.png',
+        phone: 'steps-phone.png',
+        liveUrl: '',
+        liveLabel: ''
       }
     };
 
     const tabs = document.querySelectorAll('.trade-tab');
+    const badgeEl = document.getElementById('tradeBadge');
+    const titleEl = document.getElementById('tradeTitle');
+    const descEl = document.getElementById('tradeDesc');
+    const laptopEl = document.getElementById('tradeLaptopImg');
+    const phoneEl = document.getElementById('tradePhoneImg');
+    const liveBox = document.getElementById('liveSiteBox');
+
     tabs.forEach(tab => {
       tab.addEventListener('click', () => {
+        const key = tab.getAttribute('data-trade');
+        const data = trades[key];
+        if (!data) return;
+
         tabs.forEach(t => {
-          t.classList.remove('bg-forest-900', 'text-cream-100', 'border-forest-900', 'font-semibold');
-          t.classList.add('bg-cream-50', 'text-forest-900', 'border-forest-900/20', 'font-medium');
+          t.classList.remove('bg-forest-dark', 'text-white', 'shadow-sm');
+          t.classList.add('bg-white/90', 'text-forest-dark', 'border', 'border-stone-300');
         });
-        tab.classList.remove('bg-cream-50', 'text-forest-900', 'border-forest-900/20', 'font-medium');
-        tab.classList.add('bg-forest-900', 'text-cream-100', 'border-forest-900', 'font-semibold');
+        tab.classList.remove('bg-white/90', 'text-forest-dark', 'border', 'border-stone-300');
+        tab.classList.add('bg-forest-dark', 'text-white', 'shadow-sm');
 
-        const data = trades[tab.dataset.trade];
-        document.getElementById('trade-badge').textContent = data.badge;
-        document.getElementById('trade-title').textContent = data.title;
-        document.getElementById('trade-desc').textContent = data.desc;
-        document.getElementById('trade-domain').textContent = data.domain;
-        document.getElementById('trade-laptop-img').src = data.laptop;
-        document.getElementById('trade-phone-img').src = data.phone;
+        badgeEl.textContent = data.badge;
+        titleEl.textContent = data.title;
+        descEl.textContent = data.desc;
+        laptopEl.src = data.laptop;
+        laptopEl.alt = data.title + ' laptop preview';
+        phoneEl.src = data.phone;
+        phoneEl.alt = data.title + ' mobile and QR card preview';
 
-        const linkEl = document.getElementById('trade-link');
-        linkEl.href = data.link;
-        linkEl.textContent = data.showLink ? 'Visit Live Site ↗' : 'Request Similar Preview →';
-        if (!data.showLink) {
-          linkEl.removeAttribute('target');
+        if (data.liveUrl) {
+          liveBox.classList.remove('hidden');
         } else {
-          linkEl.setAttribute('target', '_blank');
+          liveBox.classList.add('hidden');
         }
       });
     });
 
-    document.querySelectorAll('.faq-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const answer = btn.nextElementSibling;
-        const icon = btn.querySelector('.faq-icon');
-        const isOpen = !answer.classList.contains('hidden');
-
-        document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
-        document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
-
-        if (!isOpen) {
-          answer.classList.remove('hidden');
-          icon.textContent = '−';
-        }
-      });
-    });
-
-    document.getElementById('preview-form').addEventListener('submit', function(e) {
+    // Preview Form Handler
+    document.getElementById('previewForm').addEventListener('submit', function(e) {
       e.preventDefault();
-
-      const name = document.getElementById('your-name').value.trim();
-      const business = document.getElementById('business-name').value.trim();
-      const contact = document.getElementById('contact-info').value.trim();
-      const interest = document.getElementById('interest').value;
-      const details = document.getElementById('trade-details').value.trim();
-
-      const message = [
-        'Hi Avalon Web Studio, I would like to request a preview:',
-        '',
-        `*Name:* ${name}`,
-        `*Business:* ${business}`,
-        `*Contact:* ${contact}`,
-        `*Package:* ${interest}`,
-        details ? `*Trade & Area:* ${details}` : ''
-      ].filter(Boolean).join('\n');
-
-      const whatsappUrl = `https://wa.me/${STUDIO_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-      document.getElementById('form-feedback').classList.remove('hidden');
-      window.open(whatsappUrl, '_blank', 'noopener');
+      document.getElementById('formFeedback').classList.remove('hidden');
     });
   </script>
 </body>
